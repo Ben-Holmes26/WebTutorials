@@ -14,3 +14,9 @@ body {
     padding: 8px;
     text-align: left;
 }
+
+.lesson-schedule {
+    background-color: lightgray;
+    padding: 20px;
+    border-radius: 10px;
+}
